@@ -1,0 +1,9 @@
+=== Lean 4.35.0 Check (sh check_lean.sh) ===
+'PC1602.passesThroughBase' depends on axioms: [propext, Quot.sound]
+'PC1602.primitiveSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1602.freshCoefficient' depends on axioms: [propext, Quot.sound]
+'PC1602.freshContraction' depends on axioms: [propext, Quot.sound]
+'PC1602.LengthData.directSumAcyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Verifier (python3 -I -B verify_pc1602.py) ===
+PASS: 8494 bar basis words, 2550 invertible matrices, Frobenius identities and rational weight separation.

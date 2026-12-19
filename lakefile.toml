@@ -1,0 +1,11 @@
+name = "PC1602"
+version = "0.1.0"
+defaultTargets = ["PC1602"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "PC1602"
